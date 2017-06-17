@@ -8,5 +8,6 @@ Git：
 6.git status --- current status for local 
 7. git reset --hard HEAD^ ------HEAD: current version; HEAD^:last version; HEAD^^:last two version
 8. git reflog --- print all history commond
-9.git checkout -- file -----Remove all modify form local area
-10.
+9.git checkout -- file -----Remove all modify form local area(use file in master to replace)
+10.git reset HEAD file ------reverse git add;
+11. git rm file & git commit
