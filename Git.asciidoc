@@ -11,3 +11,8 @@ Git：
 9.git checkout -- file -----Remove all modify form local area(use file in master to replace)
 10.git reset HEAD file ------reverse git add;
 11. git rm file & git commit
+12.git checkout -b dev ---checkout file and seitch to branch dev
+13.git branch dev ---create a new branch dev
+14.git checkout dev ----switch to branch dev
+15.git merge <name>
+16.git branch -d <name>
